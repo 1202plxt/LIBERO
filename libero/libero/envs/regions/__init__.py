@@ -13,6 +13,7 @@ value: lower-case naming, {problem_name}.{region_sampler_class_name}
 """
 REGION_SAMPLERS = {
     "libero_tabletop_manipulation": {"table": TableRegionSampler},
+    "libero_custom_task": {"table": TableRegionSampler},
     "libero_floor_manipulation": {"floor": TableRegionSampler},
     "libero_coffee_table_manipulation": {"coffee_table": TableRegionSampler},
     "libero_living_room_tabletop_manipulation": {
