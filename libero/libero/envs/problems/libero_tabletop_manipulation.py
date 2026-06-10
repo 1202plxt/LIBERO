@@ -210,3 +210,8 @@ class Libero_Tabletop_Manipulation(BDDLBaseDomain):
                 0.7702690958976746,
             ],
         )
+
+
+@register_problem
+class Libero_Custom_Task(Libero_Tabletop_Manipulation):
+    pass
